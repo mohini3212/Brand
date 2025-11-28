@@ -42,7 +42,7 @@ export const Features = () => {
     return (
 
 
-        <section className="margin-top">
+        <section className="margin-top" id="features">
             <div className="heading">
                 <h2>Powerful Features</h2>
                 <p>Everything you need to succeed, built into one seamless platform.</p>

@@ -26,7 +26,7 @@ export const Testimonals = () => {
         },
     ]
     return (
-        <section className="margin-top">
+        <section className="margin-top" id="testimonals">
             <div className="bg-color">
                 <div className="container">
                     <div className="heading">
