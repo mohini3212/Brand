@@ -5,6 +5,7 @@ import { Home } from './components/Home';
 import { Features } from './components/Features';
 import { Testimonals } from './components/Testimonal';
 import { Navbar } from './components/Navbar';
+import { Blog } from './components/Blog';
 
 export const App = () => {
   return (
@@ -12,6 +13,7 @@ export const App = () => {
       <Navbar />
       <Home />
       <Features />
+      <Blog />
       <Testimonals />
       <Footer />
     </>

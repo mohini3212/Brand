@@ -38,7 +38,7 @@ export const Testimonals = () => {
                             const { name, role, content, stars, img } = curElem;
 
                             return (
-                                <div className="col-md-4  margin-top" key={index}>
+                                <div className="col-md-6 col-lg-4   margin-top" key={index}>
                                     <div className="card testimonal ">
                                         <div className="star">{stars} {stars} {stars} {stars}</div>
                                         <div className="card-body">

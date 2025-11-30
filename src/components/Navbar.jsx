@@ -36,8 +36,8 @@ export const Navbar = () => {
 
 
                         <li className="nav-item">
-                            <a className="nav-link" href="#">
-                                Pricing
+                            <a className="nav-link" href="#blog">
+                                Blog
                             </a>
                         </li>
 
